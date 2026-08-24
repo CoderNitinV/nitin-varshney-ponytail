@@ -1,0 +1,10 @@
+{
+  "name": "nitin-varshney-ponytail",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Nitin Varshney's terminal-style Solution Consultant portfolio.",
+  "scripts": {
+    "dev": "python3 -m http.server 5174",
+    "start": "python3 -m http.server 5174"
+  }
+}
