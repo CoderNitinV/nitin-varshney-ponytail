@@ -1,14 +1,16 @@
 (function () {
   const root = document.documentElement;
   const themeToggle = document.querySelector('[data-theme-toggle]');
+  const themeLabel = document.querySelector('[data-theme-label]');
   const menuToggle = document.querySelector('[data-menu-toggle]');
   const mobileNav = document.querySelector('#mobile-nav');
   const year = document.querySelector('[data-year]');
-  const themeStorageKey = 'nitin-ponytail-theme';
+  const themeStorageKey = 'nitin-ponytail-theme-v2';
 
   function setTheme(theme) {
     root.setAttribute('data-theme', theme);
     themeToggle.setAttribute('aria-label', theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode');
+    themeLabel.textContent = theme === 'dark' ? '* light mode' : '* dark mode';
 
     try {
       localStorage.setItem(themeStorageKey, theme);
